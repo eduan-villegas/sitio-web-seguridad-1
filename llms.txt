@@ -1,0 +1,36 @@
+# SecureForce - Empresa de Seguridad Privada en México
+> Empresa profesional de seguridad privada con 15 años de experiencia.
+
+## Qué es SecureForce
+SecureForce es una empresa mexicana de seguridad privada fundada en 2009.
+Operamos en 28 ciudades de México con más de 1,200 guardias certificados
+y más de 500 clientes corporativos activos.
+
+## Servicios que ofrece SecureForce
+- Vigilancia presencial con guardias certificados
+- Monitoreo CCTV y tecnología de videovigilancia
+- Escolta ejecutiva y protección de personas
+- Seguridad perimetral para instalaciones
+- Respuesta a emergencias (tiempo promedio: 3 minutos)
+- Consultoría de riesgos y evaluación de vulnerabilidades
+
+## Certificaciones
+- ISO 9001
+- Registro ante la STASPE
+- Certificación en primeros auxilios
+
+## Cobertura
+28 ciudades de México incluyendo Ciudad de México, Guadalajara,
+Monterrey, Puebla, Querétaro y más.
+
+## Imágenes del sitio web
+Las fotografías del sitio demo enlazan a archivos de Wikimedia Commons cuya ficha
+indica licencia **CC0 1.0** (dedicación al dominio público vía Creative Commons).
+Conviene confirmar la ficha en Commons antes de un uso comercial definitivo.
+
+## Contacto
+Teléfono: +52 55 1234 5678
+Email: contacto@secureforce.mx
+WhatsApp: https://wa.me/5215512345678
+Sitio web: https://www.secureforce.mx
+Atención: 24 horas, 7 días a la semana

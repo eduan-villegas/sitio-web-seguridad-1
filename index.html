@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureForce | Empresa de Seguridad Privada en México</title>
+  <meta name="description" content="SecureForce ofrece servicios profesionales de seguridad privada en México: vigilancia, CCTV, escolta ejecutiva y más. 15 años de experiencia. Cotiza ahora.">
+  <link rel="canonical" href="https://www.secureforce.mx/">
+  <meta property="og:title" content="SecureForce | Seguridad Privada en México">
+  <meta property="og:description" content="Empresa líder en seguridad privada con vigilancia certificada, CCTV y escolta ejecutiva en 28 ciudades de México.">
+  <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Skyscrapers_in_Mexico_City_2.jpg/960px-Skyscrapers_in_Mexico_City_2.jpg">
+  <meta property="og:url" content="https://www.secureforce.mx/">
+  <meta property="og:locale" content="es_MX">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: { DEFAULT: '#C8A964', light: '#E2C97E', dark: '#A6883D' },
+            dark: { DEFAULT: '#0a0a0a', 2: '#111214', 3: '#1a1c20', 4: '#22252b' }
+          },
+          fontFamily: {
+            display: ['Bebas Neue', 'cursive'],
+            body: ['DM Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: #0a0a0a; color: white; }
+
+    @keyframes pulse-ring {
+      0% { transform: scale(1); opacity: 0.7; }
+      100% { transform: scale(1.7); opacity: 0; }
+    }
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fade-in {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes scroll-line {
+      0%   { height: 0; opacity: 1; }
+      100% { height: 48px; opacity: 0; }
+    }
+
+    .fade-up  { opacity: 0; }
+    .fade-in  { opacity: 0; }
+    .fade-up.visible  { animation: fade-up  0.6s ease forwards; }
+    .fade-in.visible  { animation: fade-in  0.5s ease forwards; }
+
+    .pulse-ring::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: #25D366;
+      animation: pulse-ring 1.8s ease-out infinite;
+    }
+
+    .dot-texture {
+      background-image: radial-gradient(circle, rgba(200,169,100,0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["LocalBusiness","SecurityService"],
+        "name": "SecureForce",
+        "description": "Empresa de seguridad privada profesional en México con 15 años de experiencia.",
+        "url": "https://www.secureforce.mx",
+        "telephone": "+52-55-1234-5678",
+        "email": "contacto@secureforce.mx",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Av. Insurgentes Sur 1234",
+          "addressLocality": "Ciudad de México",
+          "addressRegion": "CDMX",
+          "postalCode": "03810",
+          "addressCountry": "MX"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 19.4326, "longitude": -99.1332 },
+        "openingHours": "Mo-Su 00:00-24:00",
+        "areaServed": "México",
+        "priceRange": "$$",
+        "sameAs": [
+          "https://facebook.com/secureforce",
+          "https://instagram.com/secureforce",
+          "https://linkedin.com/company/secureforce"
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.secureforce.mx/" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="font-body antialiased text-white bg-dark pt-20 pb-20 md:pb-0">
+
+  <nav id="navbar-desktop" class="hidden md:block fixed top-0 w-full z-50 bg-transparent transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between h-20 border-b border-transparent">
+      <a href="index.html" class="flex items-baseline gap-1 group">
+        <span class="font-display text-2xl text-white tracking-wide">SECURE</span><span class="font-display text-2xl text-gold tracking-wide">FORCE</span>
+      </a>
+      <div class="flex items-center gap-10">
+        <div class="flex items-center gap-8 text-sm text-white/70">
+          <a href="index.html" data-page="index.html" class="hover:text-gold transition-colors">Inicio</a>
+          <a href="servicios.html" data-page="servicios.html" class="hover:text-gold transition-colors">Servicios</a>
+          <a href="nosotros.html" data-page="nosotros.html" class="hover:text-gold transition-colors">Nosotros</a>
+          <a href="blog.html" data-page="blog.html" class="hover:text-gold transition-colors">Blog</a>
+          <a href="contacto.html" data-page="contacto.html" class="hover:text-gold transition-colors">Contacto</a>
+        </div>
+        <span class="text-xs text-gold/70 hidden lg:inline tracking-wide">● Certificado ISO</span>
+        <a href="contacto.html" class="border border-gold text-gold text-sm px-4 py-2 rounded hover:bg-gold hover:text-black transition-all duration-200 active:scale-95">Cotizar ahora</a>
+      </div>
+    </div>
+  </nav>
+
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-xl border-t border-white/10 pb-[max(0.25rem,env(safe-area-inset-bottom))]" aria-label="Navegación móvil">
+    <div class="grid grid-cols-5 h-16 place-items-center text-[10px] uppercase tracking-wider text-white/40">
+      <a href="index.html" data-page="index.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        <span>Inicio</span>
+      </a>
+      <a href="servicios.html" data-page="servicios.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        <span>Servicios</span>
+      </a>
+      <a href="nosotros.html" data-page="nosotros.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        <span>Nosotros</span>
+      </a>
+      <a href="blog.html" data-page="blog.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+        <span>Blog</span>
+      </a>
+      <a href="contacto.html" data-page="contacto.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        <span>Contacto</span>
+      </a>
+    </div>
+  </nav>
+
+  <a href="https://wa.me/5215512345678?text=Hola,%20me%20interesa%20cotizar%20sus%20servicios%20de%20seguridad" target="_blank" rel="noopener" class="group fixed bottom-20 right-4 md:bottom-6 md:right-6 z-50 flex items-center justify-center w-14 h-14 rounded-full pulse-ring" style="background: #25D366; border: 1.5px solid #1da851;" aria-label="WhatsApp SecureForce">
+    <svg viewBox="0 0 24 24" fill="white" width="28" height="28" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.122 1.526 5.855L.057 23.886l6.195-1.438A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.371l-.36-.214-3.722.863.93-3.613-.235-.372A9.818 9.818 0 1112 21.818z"/>
+    </svg>
+    <span class="pointer-events-none absolute bottom-16 right-0 bg-dark-3 border border-white/10 text-white text-xs px-3 py-2 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 hidden md:block">¿Necesitas seguridad? Escríbenos</span>
+  </a>
+
+  <main>
+    <section class="relative min-h-screen flex items-center dot-texture bg-dark border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 py-24 lg:py-0 w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+        <div class="fade-up order-2 lg:order-1" data-delay="0">
+          <p class="text-gold text-xs uppercase tracking-[0.3em] mb-6">CIUDAD DE MÉXICO · DESDE 2009</p>
+          <h1 class="font-display leading-none">
+            <span class="block text-[clamp(3.5rem,9vw,8rem)] text-white">PROTEGEMOS</span>
+            <span class="block text-[clamp(3.5rem,9vw,8rem)] text-white/20">LO QUE MÁS</span>
+            <span class="block text-[clamp(3.5rem,9vw,8rem)] text-gold">IMPORTA.</span>
+          </h1>
+          <div class="w-16 h-px bg-gold my-8" aria-hidden="true"></div>
+          <p class="text-white/50 text-lg max-w-md leading-relaxed">Más de 15 años protegiendo empresas, ejecutivos e instalaciones en 28 ciudades de México con tecnología de vanguardia.</p>
+          <div class="flex flex-col sm:flex-row gap-4 mt-10 items-stretch sm:items-center">
+            <a href="contacto.html" class="text-center bg-gold text-black text-sm font-semibold px-8 py-4 rounded hover:bg-gold-light active:scale-95 transition-all duration-150">Cotizar servicio →</a>
+            <a href="servicios.html" class="text-center border border-white/20 text-white text-sm px-8 py-4 rounded hover:border-gold/50 hover:text-gold transition-all active:scale-95 duration-150">Ver servicios</a>
+          </div>
+          <p class="text-gold/70 text-xs mt-4 tracking-widest uppercase">● ISO 9001 · STASPE</p>
+        </div>
+        <div class="fade-up relative order-1 lg:order-2 rounded-lg overflow-hidden border border-white/10" data-delay="100">
+          <div class="absolute inset-0 bg-gradient-to-l from-transparent to-dark z-10 pointer-events-none"></div>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Skyscrapers_in_Mexico_City_2.jpg/960px-Skyscrapers_in_Mexico_City_2.jpg" alt="Rascacielos y distrito financiero en Ciudad de México" class="w-full h-[420px] lg:h-[560px] object-cover" width="960" height="640" fetchpriority="high" loading="eager">
+        </div>
+      </div>
+      <div class="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-3 text-white/30 text-[10px] uppercase tracking-[0.4em]">
+        <div class="w-px bg-gold/50 overflow-hidden" style="height:48px;">
+          <div class="w-full bg-gold" style="animation: scroll-line 2s ease-in-out infinite;"></div>
+        </div>
+        <span class="rotate-90 origin-center translate-y-6">scroll</span>
+      </div>
+    </section>
+
+    <section class="bg-dark-3 border-y border-white/10 py-4 fade-up">
+      <div class="max-w-7xl mx-auto px-6 flex justify-center gap-8 md:gap-16 flex-wrap text-white/40 text-xs uppercase tracking-widest">
+        <span class="hover:text-gold transition-colors cursor-default">● ISO 9001</span>
+        <span class="hover:text-gold transition-colors cursor-default">● Certificado STASPE</span>
+        <span class="hover:text-gold transition-colors cursor-default">● +500 clientes</span>
+        <span class="hover:text-gold transition-colors cursor-default">● Respuesta en 3 min</span>
+        <span class="hover:text-gold transition-colors cursor-default">● Operación 24/7</span>
+      </div>
+    </section>
+
+    <section class="py-24 px-6 lg:px-12 dot-texture bg-dark border-b border-white/10">
+      <div class="max-w-7xl mx-auto text-center fade-up">
+        <p class="text-gold text-xs tracking-widest uppercase mb-4">Nuestros servicios</p>
+        <h2 class="font-display text-[clamp(2.5rem,6vw,5rem)] text-white">¿Qué hacemos?</h2>
+      </div>
+      <div class="max-w-7xl mx-auto mt-12 grid grid-cols-1 md:grid-cols-3 gap-3">
+        <a href="servicios.html" class="fade-up md:col-span-2 bg-white/5 backdrop-blur-md border border-white/10 rounded-lg p-8 hover:-translate-y-1 hover:border-gold/40 transition-all duration-300 block" data-delay="100">
+          <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          <h3 class="font-display text-2xl text-white mt-4">Vigilancia Presencial</h3>
+          <p class="text-white/50 text-sm mt-2 leading-relaxed">Guardias certificados en turnos planificados, bitácoras digitales y supervisión en tiempo real.</p>
+          <span class="text-gold text-sm mt-4 inline-block hover:underline">Ver más →</span>
+        </a>
+        <a href="servicios.html" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg p-8 hover:-translate-y-1 hover:border-gold/40 transition-all duration-300 block" data-delay="200">
+          <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+          <h3 class="font-display text-2xl text-white mt-4">Monitoreo CCTV</h3>
+          <p class="text-white/50 text-sm mt-2 leading-relaxed">Videovigilancia HD, analítica de video y centro de monitoreo 24/7.</p>
+          <span class="text-gold text-sm mt-4 inline-block hover:underline">Ver más →</span>
+        </a>
+        <a href="servicios.html" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg p-8 hover:-translate-y-1 hover:border-gold/40 transition-all duration-300 block" data-delay="0">
+          <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          <h3 class="font-display text-2xl text-white mt-4">Escolta Ejecutiva</h3>
+          <p class="text-white/50 text-sm mt-2 leading-relaxed">Rutas seguras, convoy y protocolos de proximidad para directivos.</p>
+          <span class="text-gold text-sm mt-4 inline-block hover:underline">Ver más →</span>
+        </a>
+        <a href="servicios.html" class="fade-up md:col-span-2 bg-white/5 backdrop-blur-md border border-white/10 rounded-lg p-8 hover:-translate-y-1 hover:border-gold/40 transition-all duration-300 block" data-delay="100">
+          <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+          <h3 class="font-display text-2xl text-white mt-4">Seguridad Perimetral</h3>
+          <p class="text-white/50 text-sm mt-2 leading-relaxed">Cercos lógicos y físicos, control de accesos y rondines perimetrales coordinados.</p>
+          <span class="text-gold text-sm mt-4 inline-block hover:underline">Ver más →</span>
+        </a>
+        <a href="servicios.html" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg p-8 hover:-translate-y-1 hover:border-gold/40 transition-all duration-300 block" data-delay="200">
+          <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+          <h3 class="font-display text-2xl text-white mt-4">Respuesta a Emergencias</h3>
+          <p class="text-white/50 text-sm mt-2 leading-relaxed">Unidades móviles y protocolos de crisis con tiempos de salida acotados.</p>
+          <span class="text-gold text-sm mt-4 inline-block hover:underline">Ver más →</span>
+        </a>
+        <a href="servicios.html" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg p-8 hover:-translate-y-1 hover:border-gold/40 transition-all duration-300 block" data-delay="300">
+          <svg class="w-7 h-7 text-gold" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+          <h3 class="font-display text-2xl text-white mt-4">Consultoría de Riesgos</h3>
+          <p class="text-white/50 text-sm mt-2 leading-relaxed">Diagnóstico, plan maestro y cumplimiento normativo.</p>
+          <span class="text-gold text-sm mt-4 inline-block hover:underline">Ver más →</span>
+        </a>
+        <a href="servicios.html" class="fade-up bg-white/5 backdrop-blur-md border border-gold/30 rounded-lg p-8 flex flex-col justify-center hover:-translate-y-1 hover:border-gold transition-all duration-300 min-h-[200px]" data-delay="400">
+          <p class="text-gold text-xs uppercase tracking-widest">Catálogo completo</p>
+          <h3 class="font-display text-2xl text-white mt-2">Ver todos los servicios</h3>
+          <span class="text-gold text-sm mt-4 inline-block hover:underline">Ir a servicios →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="bg-dark-4 border-y border-white/10 py-20 fade-up">
+      <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div>
+          <p class="font-display text-6xl md:text-7xl text-gold counter" data-target="15" data-suffix="+">0+</p>
+          <p class="text-white/40 text-sm uppercase tracking-wider mt-2">Años</p>
+        </div>
+        <div>
+          <p class="font-display text-6xl md:text-7xl text-gold counter" data-target="500" data-suffix="+">0+</p>
+          <p class="text-white/40 text-sm uppercase tracking-wider mt-2">Clientes</p>
+        </div>
+        <div>
+          <p class="font-display text-6xl md:text-7xl text-gold counter" data-target="1200" data-suffix="+">0+</p>
+          <p class="text-white/40 text-sm uppercase tracking-wider mt-2">Guardias</p>
+        </div>
+        <div>
+          <p class="font-display text-6xl md:text-7xl text-gold counter" data-target="28" data-suffix="">0</p>
+          <p class="text-white/40 text-sm uppercase tracking-wider mt-2">Ciudades</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-24 px-6 fade-up">
+      <div class="max-w-3xl mx-auto bg-white/5 backdrop-blur-md border border-white/10 rounded-lg p-12 relative overflow-hidden">
+        <span class="font-display text-[12rem] text-gold/10 absolute -top-8 left-4 leading-none pointer-events-none select-none" aria-hidden="true">“</span>
+        <blockquote class="text-white/80 text-xl italic leading-relaxed relative z-10">SecureForce elevó nuestro estándar de seguridad perimetral y el monitoreo de accesos en menos de 90 días. El equipo es visible, profesional y alineado a auditorías corporativas.</blockquote>
+        <div class="flex items-center gap-4 mt-8 relative z-10">
+          <div class="w-14 h-14 rounded-full border border-gold bg-gold/10 flex items-center justify-center font-display text-lg text-gold shrink-0" aria-hidden="true">ME</div>
+          <div>
+            <p class="font-display text-xl text-gold">Mariana Elizondo Vázquez</p>
+            <p class="text-white/40 text-sm">Directora de Operaciones · Logística Norte S.A. de C.V.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-gold py-20 px-6 text-center text-black border-t border-gold-dark fade-up">
+      <h2 class="font-display text-[clamp(2.5rem,6vw,5rem)] leading-tight">¿LISTO PARA PROTEGER TU EMPRESA?</h2>
+      <p class="text-black/70 max-w-lg mx-auto mt-4">Cotización sin costo, diagnóstico inicial y propuesta acotada a tu industria y ubicación.</p>
+      <p class="text-black/50 text-xs uppercase tracking-widest mt-2">● ISO 9001 certificado</p>
+      <a href="contacto.html" class="inline-block bg-black text-white px-10 py-4 rounded hover:bg-dark-2 active:scale-95 transition-all mt-8">Solicitar cotización gratuita</a>
+    </section>
+  </main>
+
+  <footer class="bg-dark border-t border-white/10 py-16 px-6 md:px-12 lg:px-24 fade-up">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div>
+        <div class="flex items-baseline gap-1 mb-4">
+          <span class="font-display text-2xl text-white">SECURE</span><span class="font-display text-2xl text-gold">FORCE</span>
+        </div>
+        <p class="text-white/50 text-sm max-w-xs leading-relaxed">Seguridad privada con estándares corporativos y cobertura nacional.</p>
+        <div class="flex gap-4 mt-6">
+          <a href="https://facebook.com/secureforce" class="text-white/40 hover:text-gold transition-colors" aria-label="Facebook">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+          </a>
+          <a href="https://instagram.com/secureforce" class="text-white/40 hover:text-gold transition-colors" aria-label="Instagram">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zM12 7a5 5 0 110 10 5 5 0 010-10zm6.5-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0zM12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/></svg>
+          </a>
+          <a href="https://linkedin.com/company/secureforce" class="text-white/40 hover:text-gold transition-colors" aria-label="LinkedIn">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V23h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.4c0-1.53-.03-3.5-2.13-3.5-2.13 0-2.46 1.67-2.46 3.39V23h-4V8z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h3 class="text-white/40 text-xs uppercase tracking-widest mb-4">Páginas</h3>
+        <ul class="space-y-2 text-sm text-white/60">
+          <li><a href="index.html" class="hover:text-gold transition-colors">Inicio</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Servicios</a></li>
+          <li><a href="nosotros.html" class="hover:text-gold transition-colors">Nosotros</a></li>
+          <li><a href="blog.html" class="hover:text-gold transition-colors">Blog</a></li>
+          <li><a href="contacto.html" class="hover:text-gold transition-colors">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-white/40 text-xs uppercase tracking-widest mb-4">Servicios</h3>
+        <ul class="space-y-2 text-sm text-white/60">
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Vigilancia</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">CCTV</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Escolta</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Seguridad Perimetral</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Emergencias</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Consultoría</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-white/40 text-xs uppercase tracking-widest mb-4">Contacto rápido</h3>
+        <ul class="space-y-4 text-sm text-white/60">
+          <li class="flex gap-3 items-start">
+            <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <span>Av. Insurgentes Sur 1234, CDMX</span>
+          </li>
+          <li class="flex gap-3 items-center">
+            <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <a href="tel:+525512345678" class="hover:text-gold transition-colors">+52 55 1234 5678</a>
+          </li>
+          <li class="flex gap-3 items-center">
+            <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <a href="mailto:contacto@secureforce.mx" class="hover:text-gold transition-colors">contacto@secureforce.mx</a>
+          </li>
+          <li class="flex gap-3 items-center">
+            <svg class="w-5 h-5 text-gold shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+            <a href="https://wa.me/5215512345678" class="hover:text-gold transition-colors" target="_blank" rel="noopener">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto border-t border-white/5 mt-12 pt-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-white/30">
+      <p>© 2026 SecureForce. Todos los derechos reservados.</p>
+      <p>Política de privacidad · Aviso legal · Términos de uso</p>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('navbar-desktop');
+      if (!nav) return;
+      if (window.scrollY > 60) {
+        nav.classList.add('bg-black/80','backdrop-blur-xl','border-b','border-white/10');
+        nav.classList.remove('bg-transparent');
+      } else {
+        nav.classList.remove('bg-black/80','backdrop-blur-xl','border-b','border-white/10');
+        nav.classList.add('bg-transparent');
+      }
+    });
+
+    const pathRaw = window.location.pathname.split('/').pop();
+    const path = pathRaw === '' || pathRaw === 'index.html' || !pathRaw.includes('.') ? 'index.html' : pathRaw;
+    document.querySelectorAll('[data-page]').forEach(link => {
+      if (link.dataset.page === path) {
+        link.classList.add('text-gold');
+        link.classList.remove('text-white/70','text-white/40');
+      }
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const delay = parseInt(entry.target.dataset.delay, 10);
+          const ms = Number.isFinite(delay) ? delay : 0;
+          setTimeout(() => {
+            entry.target.classList.add('visible');
+          }, ms);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up, .fade-in').forEach((el, i) => {
+      if (el.dataset.delay === undefined) el.dataset.delay = String(i * 80);
+      observer.observe(el);
+    });
+
+    const counters = document.querySelectorAll('.counter');
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = parseInt(el.dataset.target, 10);
+          const suffix = el.dataset.suffix || '';
+          const duration = 2000;
+          const start = performance.now();
+          const animate = (now) => {
+            const elapsed = now - start;
+            const progress = Math.min(elapsed / duration, 1);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = Math.floor(eased * target) + suffix;
+            if (progress < 1) requestAnimationFrame(animate);
+          };
+          requestAnimationFrame(animate);
+          counterObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(el => counterObserver.observe(el));
+
+    document.getElementById('burger')?.addEventListener('click', () => {
+      document.getElementById('mobile-menu')?.classList.toggle('hidden');
+    });
+
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const answer = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        answer.classList.toggle('hidden');
+        if (icon) icon.style.transform = answer.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(45deg)';
+      });
+    });
+  </script>
+  <script src="js/site-chatbot.js" defer></script>
+</body>
+</html>

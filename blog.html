@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog de Seguridad Privada en México | SecureForce</title>
+  <meta name="description" content="Artículos y consejos sobre seguridad privada en México: vigilancia, CCTV, escolta ejecutiva y más. Expertos en seguridad con 15 años de experiencia.">
+  <link rel="canonical" href="https://www.secureforce.mx/blog.html">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            gold: { DEFAULT: '#C8A964', light: '#E2C97E', dark: '#A6883D' },
+            dark: { DEFAULT: '#0a0a0a', 2: '#111214', 3: '#1a1c20', 4: '#22252b' }
+          },
+          fontFamily: {
+            display: ['Bebas Neue', 'cursive'],
+            body: ['DM Sans', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'DM Sans', sans-serif; background: #0a0a0a; color: white; }
+    @keyframes pulse-ring {
+      0% { transform: scale(1); opacity: 0.7; }
+      100% { transform: scale(1.7); opacity: 0; }
+    }
+    @keyframes fade-up {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fade-in {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    .fade-up  { opacity: 0; }
+    .fade-in  { opacity: 0; }
+    .fade-up.visible  { animation: fade-up  0.6s ease forwards; }
+    .fade-in.visible  { animation: fade-in  0.5s ease forwards; }
+    .pulse-ring::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: #25D366;
+      animation: pulse-ring 1.8s ease-out infinite;
+    }
+    .dot-texture {
+      background-image: radial-gradient(circle, rgba(200,169,100,0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://www.secureforce.mx/" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.secureforce.mx/blog.html" }
+        ]
+      },
+      {
+        "@type": "Blog",
+        "name": "Blog SecureForce",
+        "description": "Consejos y noticias sobre seguridad privada en México.",
+        "url": "https://www.secureforce.mx/blog.html",
+        "publisher": { "@type": "Organization", "name": "SecureForce" }
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "5 señales de que tu empresa necesita seguridad privada",
+        "datePublished": "2026-01-12",
+        "author": { "@type": "Person", "name": "Andrea Salinas Fierro" },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Skyscrapers_in_Mexico_City_2.jpg/960px-Skyscrapers_in_Mexico_City_2.jpg",
+        "url": "https://www.secureforce.mx/blog.html#articulo-1"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "¿Cómo elegir una empresa de seguridad privada confiable en México?",
+        "datePublished": "2025-11-03",
+        "author": { "@type": "Person", "name": "Roberto Cázares Luna" },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Neat_conference_room_%28Unsplash%29.jpg/960px-Neat_conference_room_%28Unsplash%29.jpg",
+        "url": "https://www.secureforce.mx/blog.html#articulo-2"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Tecnología CCTV en 2026: qué debes saber antes de instalar",
+        "datePublished": "2026-02-20",
+        "author": { "@type": "Person", "name": "Héctor Fuentes Ríos" },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Security_camera_around_Ebisu_Garden_Place.jpg/960px-Security_camera_around_Ebisu_Garden_Place.jpg",
+        "url": "https://www.secureforce.mx/blog.html#articulo-3"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Protocolos de seguridad para eventos corporativos en México",
+        "datePublished": "2025-12-08",
+        "author": { "@type": "Person", "name": "Laura Méndez Ortega" },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Tables_in_a_boardroom_%28Unsplash%29.jpg/960px-Tables_in_a_boardroom_%28Unsplash%29.jpg",
+        "url": "https://www.secureforce.mx/blog.html#articulo-4"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "¿Cuándo es necesaria la escolta ejecutiva? Guía completa",
+        "datePublished": "2026-03-02",
+        "author": { "@type": "Person", "name": "Ricardo Valverde Ibarra" },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Bay-limo-pink-lexus-limo.jpg/960px-Bay-limo-pink-lexus-limo.jpg",
+        "url": "https://www.secureforce.mx/blog.html#articulo-5"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Errores comunes en seguridad perimetral que debes evitar",
+        "datePublished": "2025-10-15",
+        "author": { "@type": "Person", "name": "Andrea Salinas Fierro" },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Chain-link-Fence.jpg/960px-Chain-link-Fence.jpg",
+        "url": "https://www.secureforce.mx/blog.html#articulo-6"
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="font-body antialiased text-white bg-dark pt-20 pb-20 md:pb-0">
+
+  <nav id="navbar-desktop" class="hidden md:block fixed top-0 w-full z-50 bg-transparent transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between h-20 border-b border-transparent">
+      <a href="index.html" class="flex items-baseline gap-1">
+        <span class="font-display text-2xl text-white tracking-wide">SECURE</span><span class="font-display text-2xl text-gold tracking-wide">FORCE</span>
+      </a>
+      <div class="flex items-center gap-10">
+        <div class="flex items-center gap-8 text-sm text-white/70">
+          <a href="index.html" data-page="index.html" class="hover:text-gold transition-colors">Inicio</a>
+          <a href="servicios.html" data-page="servicios.html" class="hover:text-gold transition-colors">Servicios</a>
+          <a href="nosotros.html" data-page="nosotros.html" class="hover:text-gold transition-colors">Nosotros</a>
+          <a href="blog.html" data-page="blog.html" class="hover:text-gold transition-colors">Blog</a>
+          <a href="contacto.html" data-page="contacto.html" class="hover:text-gold transition-colors">Contacto</a>
+        </div>
+        <span class="text-xs text-gold/70 hidden lg:inline tracking-wide">● Certificado ISO</span>
+        <a href="contacto.html" class="border border-gold text-gold text-sm px-4 py-2 rounded hover:bg-gold hover:text-black transition-all duration-200 active:scale-95">Cotizar ahora</a>
+      </div>
+    </div>
+  </nav>
+
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-xl border-t border-white/10 pb-[max(0.25rem,env(safe-area-inset-bottom))]" aria-label="Navegación móvil">
+    <div class="grid grid-cols-5 h-16 place-items-center text-[10px] uppercase tracking-wider text-white/40">
+      <a href="index.html" data-page="index.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        <span>Inicio</span>
+      </a>
+      <a href="servicios.html" data-page="servicios.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+        <span>Servicios</span>
+      </a>
+      <a href="nosotros.html" data-page="nosotros.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+        <span>Nosotros</span>
+      </a>
+      <a href="blog.html" data-page="blog.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg>
+        <span>Blog</span>
+      </a>
+      <a href="contacto.html" data-page="contacto.html" class="flex flex-col items-center gap-1 pt-1 w-full h-full justify-center hover:text-gold transition-colors">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+        <span>Contacto</span>
+      </a>
+    </div>
+  </nav>
+
+  <a href="https://wa.me/5215512345678?text=Hola,%20me%20interesa%20cotizar%20sus%20servicios%20de%20seguridad" target="_blank" rel="noopener" class="group fixed bottom-20 right-4 md:bottom-6 md:right-6 z-50 flex items-center justify-center w-14 h-14 rounded-full pulse-ring" style="background: #25D366; border: 1.5px solid #1da851;" aria-label="WhatsApp SecureForce">
+    <svg viewBox="0 0 24 24" fill="white" width="28" height="28" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.554 4.122 1.526 5.855L.057 23.886l6.195-1.438A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.007-1.371l-.36-.214-3.722.863.93-3.613-.235-.372A9.818 9.818 0 1112 21.818z"/>
+    </svg>
+    <span class="pointer-events-none absolute bottom-16 right-0 bg-dark-3 border border-white/10 text-white text-xs px-3 py-2 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 hidden md:block">¿Necesitas seguridad? Escríbenos</span>
+  </a>
+
+  <main>
+    <section class="relative h-72 flex items-end pb-16 dot-texture bg-dark-3 border-b border-white/10 fade-up">
+      <div class="max-w-7xl mx-auto px-6 lg:px-12 w-full">
+        <p class="text-white/30 text-sm mb-4"><a href="index.html" class="hover:text-gold transition-colors">Inicio</a> / Blog</p>
+        <h1 class="font-display text-[clamp(3rem,8vw,7rem)] text-white leading-none">BLOG Y NOTICIAS</h1>
+        <p class="text-white/60 max-w-2xl mt-6 leading-relaxed">Consejos, guías y noticias sobre seguridad privada en México.</p>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 lg:px-12 py-16 fade-up" id="articulo-1">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 bg-white/5 backdrop-blur-md border border-white/10 rounded-lg overflow-hidden hover:-translate-y-1 transition-all duration-300">
+        <div class="relative h-64 lg:h-auto min-h-[280px]">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Skyscrapers_in_Mexico_City_2.jpg/960px-Skyscrapers_in_Mexico_City_2.jpg" alt="Distrito de rascacielos en Ciudad de México" class="absolute inset-0 w-full h-full object-cover lg:rounded-l-lg" loading="lazy" width="960" height="640">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-dark/80 pointer-events-none"></div>
+        </div>
+        <div class="p-8 lg:p-12 flex flex-col justify-center">
+          <p class="text-gold text-xs uppercase tracking-widest">Seguridad empresarial</p>
+          <p class="text-white/30 text-sm mt-2">12 ene 2026 · 8 min lectura</p>
+          <h2 class="font-display text-3xl md:text-4xl text-white mt-4 leading-tight">5 señales de que tu empresa necesita contratar seguridad privada</h2>
+          <p class="text-white/50 mt-4 leading-relaxed">Si tus accesos no tienen control visible, aumentan robos hormiga o incidentes en estacionamiento, tu empresa ya está enviando señales de riesgo. La seguridad privada documenta accesos, desincentiva delitos oportunistas y da continuidad operativa cuando hay crisis.</p>
+          <a href="contacto.html" class="text-gold text-sm mt-6 hover:underline w-fit">Leer artículo completo →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 lg:px-12 pb-24 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <article id="articulo-1-card" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300" data-delay="0">
+        <div class="relative h-52 overflow-hidden">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Logistics_at_NHK_Shibuya.jpg/960px-Logistics_at_NHK_Shibuya.jpg" alt="Personal de seguridad y control de acceso en instalación" class="w-full h-full object-cover" loading="lazy" width="960" height="640">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent pointer-events-none"></div>
+          <p class="absolute bottom-3 left-3 text-gold text-xs uppercase tracking-widest">Empresas</p>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <p class="text-white/30 text-xs mb-2">12 ene 2026</p>
+          <h3 class="font-display text-xl text-white leading-snug">5 señales de que tu empresa necesita seguridad privada</h3>
+          <p class="text-white/50 text-sm mt-3 line-clamp-2">Cuando los incidentes suben y no hay bitácora confiable, externalizar vigilancia reduce pérdidas y mejora auditorías.</p>
+          <a href="contacto.html" class="text-gold text-sm mt-auto pt-6 hover:underline">Leer más →</a>
+        </div>
+      </article>
+
+      <article id="articulo-2" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300" data-delay="100">
+        <div class="relative h-52 overflow-hidden">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Neat_conference_room_%28Unsplash%29.jpg/960px-Neat_conference_room_%28Unsplash%29.jpg" alt="Sala de conferencias para evaluación de proveedores y reuniones formales" class="w-full h-full object-cover" loading="lazy" width="960" height="640">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent pointer-events-none"></div>
+          <p class="absolute bottom-3 left-3 text-gold text-xs uppercase tracking-widest">Proveedores</p>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <p class="text-white/30 text-xs mb-2">3 nov 2025</p>
+          <h3 class="font-display text-xl text-white leading-snug">¿Cómo elegir una empresa de seguridad privada confiable en México?</h3>
+          <p class="text-white/50 text-sm mt-3 line-clamp-2">Verifica certificaciones, referencias en tu vertical y claridad en SLAs de respuesta antes de firmar.</p>
+          <a href="contacto.html" class="text-gold text-sm mt-auto pt-6 hover:underline">Leer más →</a>
+        </div>
+      </article>
+
+      <article id="articulo-3" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300" data-delay="200">
+        <div class="relative h-52 overflow-hidden">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Security_camera_around_Ebisu_Garden_Place.jpg/960px-Security_camera_around_Ebisu_Garden_Place.jpg" alt="Cámara de CCTV en entorno urbano" class="w-full h-full object-cover" loading="lazy" width="960" height="640">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent pointer-events-none"></div>
+          <p class="absolute bottom-3 left-3 text-gold text-xs uppercase tracking-widest">Tecnología</p>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <p class="text-white/30 text-xs mb-2">20 feb 2026</p>
+          <h3 class="font-display text-xl text-white leading-snug">Tecnología CCTV en 2026: qué debes saber antes de instalar</h3>
+          <p class="text-white/50 text-sm mt-3 line-clamp-2">Analítica on-edge, retención normativa y segmentación de red son decisiones base, no extras.</p>
+          <a href="contacto.html" class="text-gold text-sm mt-auto pt-6 hover:underline">Leer más →</a>
+        </div>
+      </article>
+
+      <article id="articulo-4" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300" data-delay="0">
+        <div class="relative h-52 overflow-hidden">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Tables_in_a_boardroom_%28Unsplash%29.jpg/960px-Tables_in_a_boardroom_%28Unsplash%29.jpg" alt="Sala tipo boardroom para protocolos y reuniones corporativas" class="w-full h-full object-cover" loading="lazy" width="960" height="640">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent pointer-events-none"></div>
+          <p class="absolute bottom-3 left-3 text-gold text-xs uppercase tracking-widest">Eventos</p>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <p class="text-white/30 text-xs mb-2">8 dic 2025</p>
+          <h3 class="font-display text-xl text-white leading-snug">Protocolos de seguridad para eventos corporativos en México</h3>
+          <p class="text-white/50 text-sm mt-3 line-clamp-2">Flujos VIP, control de backstage y comunicación con autoridades locales evitan incidentes mediatizados.</p>
+          <a href="contacto.html" class="text-gold text-sm mt-auto pt-6 hover:underline">Leer más →</a>
+        </div>
+      </article>
+
+      <article id="articulo-5" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300" data-delay="100">
+        <div class="relative h-52 overflow-hidden">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Bay-limo-pink-lexus-limo.jpg/960px-Bay-limo-pink-lexus-limo.jpg" alt="Limusina alargada para transporte ejecutivo o grupal" class="w-full h-full object-cover" loading="lazy" width="960" height="640">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent pointer-events-none"></div>
+          <p class="absolute bottom-3 left-3 text-gold text-xs uppercase tracking-widest">Escolta</p>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <p class="text-white/30 text-xs mb-2">2 mar 2026</p>
+          <h3 class="font-display text-xl text-white leading-snug">¿Cuándo es necesaria la escolta ejecutiva? Guía completa</h3>
+          <p class="text-white/50 text-sm mt-3 line-clamp-2">Viajes a zonas calientes, exposición mediática o transporte de activos críticos disparan el umbral recomendado.</p>
+          <a href="contacto.html" class="text-gold text-sm mt-auto pt-6 hover:underline">Leer más →</a>
+        </div>
+      </article>
+
+      <article id="articulo-6" class="fade-up bg-white/5 backdrop-blur-md border border-white/10 rounded-lg overflow-hidden flex flex-col hover:-translate-y-1 transition-all duration-300" data-delay="200">
+        <div class="relative h-52 overflow-hidden">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Chain-link-Fence.jpg/960px-Chain-link-Fence.jpg" alt="Cerca de malla ciclónica en perímetro" class="w-full h-full object-cover" loading="lazy" width="960" height="640">
+          <div class="absolute inset-0 bg-gradient-to-t from-dark to-transparent pointer-events-none"></div>
+          <p class="absolute bottom-3 left-3 text-gold text-xs uppercase tracking-widest">Perímetro</p>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <p class="text-white/30 text-xs mb-2">15 oct 2025</p>
+          <h3 class="font-display text-xl text-white leading-snug">Errores comunes en seguridad perimetral que debes evitar</h3>
+          <p class="text-white/50 text-sm mt-3 line-clamp-2">Iluminación insuficiente, CCTV sin cobertura de puntos ciegos y accesos compartidos son fallas recurrentes.</p>
+          <a href="contacto.html" class="text-gold text-sm mt-auto pt-6 hover:underline">Leer más →</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="max-w-7xl mx-auto px-6 lg:px-12 pb-24 fade-up">
+      <div class="bg-gold/10 border border-gold/20 rounded-lg p-8 text-center">
+        <p class="font-display text-2xl md:text-3xl text-white">¿Necesitas asesoría de seguridad?</p>
+        <p class="text-white/50 text-sm mt-2 max-w-lg mx-auto">Agenda diagnóstico inicial sin costo y recibe un plan por fases.</p>
+        <a href="contacto.html" class="inline-block mt-6 border border-gold text-gold px-8 py-3 rounded hover:bg-gold hover:text-black active:scale-95 transition-all">Hablar con un asesor →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-dark border-t border-white/10 py-16 px-6 md:px-12 lg:px-24 fade-in">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div>
+        <div class="flex items-baseline gap-1 mb-4">
+          <span class="font-display text-2xl text-white">SECURE</span><span class="font-display text-2xl text-gold">FORCE</span>
+        </div>
+        <p class="text-white/50 text-sm max-w-xs leading-relaxed">Seguridad privada con estándares corporativos y cobertura nacional.</p>
+        <div class="flex gap-4 mt-6">
+          <a href="https://facebook.com/secureforce" class="text-white/40 hover:text-gold transition-colors" aria-label="Facebook"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg></a>
+          <a href="https://instagram.com/secureforce" class="text-white/40 hover:text-gold transition-colors" aria-label="Instagram"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M7.75 2h8.5A5.75 5.75 0 0122 7.75v8.5A5.75 5.75 0 0116.25 22h-8.5A5.75 5.75 0 012 16.25v-8.5A5.75 5.75 0 017.75 2zm0 1.5A4.25 4.25 0 003.5 7.75v8.5A4.25 4.25 0 007.75 20.5h8.5a4.25 4.25 0 004.25-4.25v-8.5A4.25 4.25 0 0016.25 3.5h-8.5zM12 7a5 5 0 110 10 5 5 0 010-10zm6.5-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0zM12 8.5a3.5 3.5 0 100 7 3.5 3.5 0 000-7z"/></svg></a>
+          <a href="https://linkedin.com/company/secureforce" class="text-white/40 hover:text-gold transition-colors" aria-label="LinkedIn"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.5 8h4V23h-4V8zm7.5 0h3.8v2.05h.05c.53-1 1.84-2.05 3.79-2.05 4.05 0 4.8 2.67 4.8 6.14V23h-4v-6.4c0-1.53-.03-3.5-2.13-3.5-2.13 0-2.46 1.67-2.46 3.39V23h-4V8z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="text-white/40 text-xs uppercase tracking-widest mb-4">Páginas</h3>
+        <ul class="space-y-2 text-sm text-white/60">
+          <li><a href="index.html" class="hover:text-gold transition-colors">Inicio</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Servicios</a></li>
+          <li><a href="nosotros.html" class="hover:text-gold transition-colors">Nosotros</a></li>
+          <li><a href="blog.html" class="hover:text-gold transition-colors">Blog</a></li>
+          <li><a href="contacto.html" class="hover:text-gold transition-colors">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-white/40 text-xs uppercase tracking-widest mb-4">Servicios</h3>
+        <ul class="space-y-2 text-sm text-white/60">
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Vigilancia</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">CCTV</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Escolta</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Seguridad Perimetral</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Emergencias</a></li>
+          <li><a href="servicios.html" class="hover:text-gold transition-colors">Consultoría</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-white/40 text-xs uppercase tracking-widest mb-4">Contacto rápido</h3>
+        <ul class="space-y-4 text-sm text-white/60">
+          <li class="flex gap-3 items-start">
+            <svg class="w-5 h-5 text-gold shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            <span>Av. Insurgentes Sur 1234, CDMX</span>
+          </li>
+          <li class="flex gap-3 items-center">
+            <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            <a href="tel:+525512345678" class="hover:text-gold transition-colors">+52 55 1234 5678</a>
+          </li>
+          <li class="flex gap-3 items-center">
+            <svg class="w-5 h-5 text-gold shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <a href="mailto:contacto@secureforce.mx" class="hover:text-gold transition-colors">contacto@secureforce.mx</a>
+          </li>
+          <li class="flex gap-3 items-center">
+            <svg class="w-5 h-5 text-gold shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/></svg>
+            <a href="https://wa.me/5215512345678" class="hover:text-gold transition-colors" target="_blank" rel="noopener">WhatsApp</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto border-t border-white/5 mt-12 pt-6 flex flex-col md:flex-row justify-between gap-4 text-xs text-white/30">
+      <p>© 2026 SecureForce. Todos los derechos reservados.</p>
+      <p>Política de privacidad · Aviso legal · Términos de uso</p>
+    </div>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      const nav = document.getElementById('navbar-desktop');
+      if (!nav) return;
+      if (window.scrollY > 60) {
+        nav.classList.add('bg-black/80','backdrop-blur-xl','border-b','border-white/10');
+        nav.classList.remove('bg-transparent');
+      } else {
+        nav.classList.remove('bg-black/80','backdrop-blur-xl','border-b','border-white/10');
+        nav.classList.add('bg-transparent');
+      }
+    });
+    const pathRaw = window.location.pathname.split('/').pop();
+    const path = pathRaw === '' || pathRaw === 'index.html' || !pathRaw.includes('.') ? 'index.html' : pathRaw;
+    document.querySelectorAll('[data-page]').forEach(link => {
+      if (link.dataset.page === path) {
+        link.classList.add('text-gold');
+        link.classList.remove('text-white/70','text-white/40');
+      }
+    });
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const delay = parseInt(entry.target.dataset.delay, 10);
+          const ms = Number.isFinite(delay) ? delay : 0;
+          setTimeout(() => { entry.target.classList.add('visible'); }, ms);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-up, .fade-in').forEach((el, i) => {
+      if (el.dataset.delay === undefined) el.dataset.delay = String(i * 80);
+      observer.observe(el);
+    });
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const answer = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        answer.classList.toggle('hidden');
+        if (icon) icon.style.transform = answer.classList.contains('hidden') ? 'rotate(0deg)' : 'rotate(45deg)';
+      });
+    });
+  </script>
+  <script src="js/site-chatbot.js" defer></script>
+</body>
+</html>
